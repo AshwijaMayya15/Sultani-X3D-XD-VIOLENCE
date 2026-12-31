@@ -1,0 +1,10 @@
+XD_X3D_Videos/
+runs/
+list/
+pr_export/
+cache_sultani/
+push_to_github.sh
+__pycache__/
+*.pyc
+logs/
+slurm-*.out
